@@ -1,2 +1,2 @@
 # OpportunityIQ
-cAn Opportunity Discovery &amp; Career Intelligence Platform — Where Opportunities Meet Intelligence.
+An Opportunity Discovery &amp; Career Intelligence Platform — Where Opportunities Meet Intelligence.
